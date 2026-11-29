@@ -1,0 +1,7 @@
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.bak
+*.mex*
+Thumbs.db
